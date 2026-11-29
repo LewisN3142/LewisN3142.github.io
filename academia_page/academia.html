@@ -1340,6 +1340,76 @@
 
           <ul>
             <li>
+              <b> Interpolation, Numerical Weather Prediction, and Some Points in Between (Long-Form)</b>
+              <p class="small-para">
+                <em> Geophysical and Astrophysical Fluid Dynamics (GAFD) Seminar (2nd December 2026) <br> University of
+                  Exeter, UK.</em>
+              </p>
+
+              <a href="https://www.exeter.ac.uk/events/faculties/ese/maths-statistics/gafd_seminar_lewis_napper_met_office.php"
+                rel="noopener noreferrer" class="external-link under-overlay under-modal-overlay">
+                Seminar Webpage</a>
+              |
+              <a href="academia_docs/Interpolation_NWP_Exeter.pdf" rel="noopener noreferrer"
+                class="local-download under-overlay under-modal-overlay"> Slides</a>
+              |
+              <button class="abstract-link under-overlay under-modal-overlay" type="button" aria-expanded="false"
+                aria-controls="External-Presentation13">
+                <i class="abstract-icon icon-angle-right"></i>Abstract
+              </button>
+
+              <div class="abstract-container" id="External-Presentation13">
+                <p class="medium-para">
+                  When programming a simulation of a physical system, as in NWP, it is common to start from an initial
+                  state consisting of
+                  variable values on a grid, such as a lon-lat grid on a sphere. Given these "on-grid" values, we may
+                  also wish to utilise
+                  values of those variables at intermediate points within the grid cells. For example, we may wish to
+                  move to a higher
+                  resolution or different type of grid.
+                </p>
+                <p class="medium-para abstract-last-para">
+                  This talk begins with a brief overview of interpolation - a family of methods for finding the values
+                  of variables at
+                  these intermediate points - taking barycentric interpolation as our example. We demonstrate that these
+                  methods depend on
+                  two known quantities (the "on-grid" values and the geometry of the underlying grid). We then highlight
+                  two key defects
+                  in barycentric interpolation which make it less than ideal for NWP: while barycentric interpolation
+                  gives
+                  a unique interpolant on triangular cells, this is not true on quads or higher degree polygons. Naively
+                  dividing these polygons into triangles is shown to lead to discontinuities and a dependence on vertex
+                  order.
+                  Furthermore, barycentric interpolation is unaware of the curvature of the geometry on which the grid
+                  lives; in
+                  particular, the scheme assumes all cells are flat and curved surfaces (a key aspect of the global
+                  model!)
+                  are faceted by the process.
+                </p>
+                <p class="medium-para abstract-last-para">
+                  With this in mind, we showcase the existence of a family of generalised interpolation schemes,
+                  focusing on the spherical
+                  mean value (SMV) scheme, which is more well suited to interpolating on spherical polygons of arbitrary
+                  degree and
+                  therefore approximates spherical harmonics more accurately than barycentric interpolation. While this
+                  scheme has
+                  previously been applied in the context of computer graphics, we present a more computationally
+                  tractable formulation and
+                  its implementation in the open-source repository Atlas.
+                  We close with a brief discussion on how these interpolation techniques can be extended to vector
+                  winds, in a spherically
+                  conscious way.
+                </p>
+                <div class="close-abstract-bar">
+                  <div style="flex-grow:1;"></div>
+                  <button class="under-modal-overlay under-overlay close-abstract-button modal-button"
+                    id="close-External-Presentation13-button" type="button" aria-expanded="false"
+                    aria-controls="External_Presentation13" aria-label="close presentation abstract">Close<i
+                      class="abstract-icon icon-close"></i></button>
+                </div>
+              </div>
+            </li>
+            <li>
               <b> Interpolation, Numerical Weather Prediction, and Some Points in Between</b>
               <p class="small-para">
                 <em> RMetS Annual Conferences (7th July 2026) <br> University of Exeter, UK.</em>
