@@ -381,30 +381,39 @@ const gallery_table = [
     height: "113",
   },
   {
-    name: "RaThumbnail3",
-    alt_text:
-      "Three soldiers stand in formation in a city street, an explosion going off behind them and a yellow box containing money flying through the air. One figure wears military fatigues, one a cowboy hat and mask, and the third a santa outfit. Tags identify them as 'Player', 'RaSaevireYT' and 'LightsGoBoom.YT.' A caption reads 'Powershift Goes Ranked Episode 1.'",
-    filter_tags: "gallery_Digital gallery_Youtube-Thumbnail",
-    description:
-      "This piece was the third in a series of thumbnails completed for the youtuber <a href='https://www.youtube.com/@Rasaevire' rel='noopener noreferrer' class='external-link under-overlay'> RaSaevire</a>, based around the game <a href='https://www.reachthefinals.com/'  class='under-overlay external-link' rel='noopener noreferrer'> The Finals</a> (logo shown in the top right) and the first in the series `Powershift goes ranked' where top seed Powershift players attempt to reign victorious in the Ranked game mode. In this episode RaSaevire was joined by two other members of team POWER: Player and LightsGoBoom, with the figures shown being their player characters. The remainder of the assets used were sourced in-game and from Embark's studio press-kit.",
-    height: "113",
-  },
-  {
-    name: "RaThumbnail4",
-    alt_text:
-      "Two ruby encrusted throwing knives are displayed balanced on their points, next to a medal reading 'S8?' The front knife has '#1' etched into the blade. A caption reads 'Season 7 Montage: Ready For Ruby.'",
-    filter_tags: "gallery_Digital gallery_Youtube-Thumbnail",
-    description:
-      "This piece was the fourth in a series of thumbnails completed for the youtuber <a href='https://www.youtube.com/@Rasaevire' rel='noopener noreferrer' class='external-link under-overlay'> RaSaevire</a>, based around the game <a href='https://www.reachthefinals.com/'  class='under-overlay external-link' rel='noopener noreferrer'> The Finals</a>. The image shows a pair of throwing knives from the game, colour and texture edited to appear as if they are a reward for achieving Ruby rank in the ranked mode of the 8th season.",
-    height: "113",
-  },
-  {
     name: "RaThumbnail5",
     alt_text:
-      "A man with gold-plated skin wearing a back tank-top stands with crossed arms in front of a raging explosion, the fire seemingly emitting from his hands. He has several metal chains on his forearms. The background is covered in thick smoke, the edges lit by the fire. A caption reads 'The Finals: Rise or Fall Full Video.",
+      "A man with gold-plated skin wearing a back tank-top stands with crossed arms in front of a raging explosion, the fire seemingly emitting from his hands. He has several metal chains on his forearms. The background is covered in thick smoke, the edges lit by the fire. A caption reads 'The Finals: Rise or Fall Full Video.'",
     filter_tags: "gallery_Digital gallery_Youtube-Thumbnail",
     description:
-      "This piece was the fifth in a series of thumbnails completed for the youtuber <a href='https://www.youtube.com/@Rasaevire' rel='noopener noreferrer' class='external-link under-overlay'> RaSaevire</a>, based around the game <a href='https://www.reachthefinals.com/'  class='under-overlay external-link' rel='noopener noreferrer'> The Finals</a> (logo shown in the bottom left). The character shown on the right is their player character, walking away from an explosion, caused by their chaos. The fire asset was taken from a screenshot of Armoured Core 6, while the smoke was taken from Embark's studio press-kit.",
+      "This piece was another in a series of thumbnails completed for the youtuber <a href='https://www.youtube.com/@Rasaevire' rel='noopener noreferrer' class='external-link under-overlay'> RaSaevire</a>, based around the game <a href='https://www.reachthefinals.com/'  class='under-overlay external-link' rel='noopener noreferrer'> The Finals</a> (logo shown in the bottom left). The character shown on the right is their player character, walking away from an explosion, caused by their chaos. The fire asset was taken from a screenshot of Armoured Core 6, while the smoke was taken from Embark's studio press-kit.",
+    height: "113",
+  },
+  {
+    name: "LightsThumbnail1",
+    alt_text:
+      "Father Christmas stands in front of a sci-fi city, wearing a red waterproof jacket and shades, holding a shotgun-style weapon aloft. Lights shine down from above him, highlighting the gun. A caption reads '11 Seasons of CL40.'",
+    filter_tags: "gallery_Digital gallery_Youtube-Thumbnail",
+    description:
+      "This piece was the first in a series of thumbnails completed for the youtuber <a href='https://www.youtube.com/@LightsGoBoom' rel='noopener noreferrer' class='external-link under-overlay'> LightsGoBoom</a>, based around the game <a href='https://www.reachthefinals.com/'  class='under-overlay external-link' rel='noopener noreferrer'> The Finals</a>. The character shown on the left is their player character (replicated and posed by myself), with the remainder of the assets being sourced from in-game and Embark's studio press-kit.",
+    height: "113",
+  },
+  {
+    name: "LightsThumbnail2",
+    alt_text:
+      "Father Christmas stands in front of a glowing letter F (The Finals Logo), surrounded by blue smoke. He is sporting his usual red hat with a white bobble, red waterproof jacket, and shades. His hands are outstretched like weighing scales, a shotgun-style weapon in his left hand and a card with an image of a shockwave on it in his right. A caption reads 'Why. Not. Both?'",
+    filter_tags: "gallery_Digital gallery_Youtube-Thumbnail",
+    description:
+      "This piece was the second in a series of thumbnails completed for the youtuber <a href='https://www.youtube.com/@LightsGoBoom' rel='noopener noreferrer' class='external-link under-overlay'> LightsGoBoom</a>, based around the game <a href='https://www.reachthefinals.com/'  class='under-overlay external-link' rel='noopener noreferrer'> The Finals</a>. Their player character is shown in the centre, holding the CL40 and Shockwave equipment, a common and lethal in-game combo.The remainder of the assets were sourced from in-game and Embark's studio press-kit.",
+    height: "113",
+  },
+  {
+    name: "LightsThumbnail3",
+    alt_text:
+      "Father Christmas stands in front of a snowy landscape, wearing a fur lined jacket and a red hat with a white bobble. He is holding a shotgun-style weapon painted with flames across his torso and has a parrot on his shoulder. To the right, a small egg with a blue Christmas hat sits in front of a stack of presents. A caption reads 'The Gift of CL40.'",
+    filter_tags: "gallery_Digital gallery_Youtube-Thumbnail",
+    description:
+      "This piece was the third in a series of thumbnails completed for the youtuber <a href='https://www.youtube.com/@LightsGoBoom' rel='noopener noreferrer' class='external-link under-overlay'> LightsGoBoom</a>, based around the game <a href='https://www.reachthefinals.com/'  class='under-overlay external-link' rel='noopener noreferrer'> The Finals</a>. The character shown on the left is their player character, with the remainder of the assets being sourced from in-game, Embark's studio press-kit, and The Finals' social media posts. The mascot on the right of the image is Nama Tamago, the official mascot of The Finals.",
     height: "113",
   },
   {
